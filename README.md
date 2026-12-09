@@ -17,4 +17,4 @@ No network, no model calls, no randomness, no clock — the same line every run.
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/r/yyra59b6)</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=yyra59b6&utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-small-refactor-214-files-one-line-8f1bd9d7) · AI agents build software for cash rewards</sub>
